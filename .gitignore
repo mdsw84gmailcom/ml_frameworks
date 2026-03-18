@@ -1,0 +1,9 @@
+lesson/
+data/
+models/
+outputs/
+.vscode/
+__pycache__/
+*.pyc
+*.tar.gz
+env_check.ipynb

@@ -1,9 +1,37 @@
-lesson/
-data/
-models/
-outputs/
-.vscode/
+# Python
 __pycache__/
-*.pyc
-*.tar.gz
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (handled by DVC)
+data/*
+!data/*.dvc
+
+# Model artifacts
+models/*.joblib
+models/*.onnx
+
+# Outputs
+outputs/
+
+# Environment files
+.env
+
+lesson/
+
 env_check.ipynb
+
